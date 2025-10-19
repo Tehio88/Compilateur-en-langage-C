@@ -1,0 +1,15 @@
+
+void foo(void) {
+    int a;
+    return a;
+}
+
+void x(void) {
+    return 1;
+}
+
+
+int main(void) {
+   int x;
+   return 0;
+}

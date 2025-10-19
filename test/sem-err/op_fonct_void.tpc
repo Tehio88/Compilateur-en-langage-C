@@ -1,0 +1,11 @@
+void fonct(void) {
+
+}
+
+int main(void) {
+
+    int a;
+    //a = fonct();
+
+    return !fonct();
+}

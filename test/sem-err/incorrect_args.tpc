@@ -1,0 +1,10 @@
+void foo(void) {}
+
+void foo2(int a) {}
+
+int main(void) {
+    
+    foo(2);
+    foo2(90, 50);
+    return 0;
+}

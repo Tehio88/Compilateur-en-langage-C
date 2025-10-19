@@ -1,0 +1,8 @@
+int fonct(void) {
+    return 3;
+}
+
+int main(void) {
+    return fonct() + 1;
+}
+

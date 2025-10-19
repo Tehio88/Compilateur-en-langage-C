@@ -1,0 +1,10 @@
+
+char a, b, c;
+int s;
+
+int main(void) {
+    int i;
+    s = i;
+    a = i || 1;
+    return i && i;
+}

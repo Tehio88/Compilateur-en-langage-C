@@ -1,0 +1,22 @@
+int z;
+void rien(int a) {}
+
+int foo(int x, int b) {
+    return (x && !1) || (!b && 4);
+}
+
+char oui(char a, char b) {
+    return a + -b;
+}
+
+char charact(void) {
+    return !'a';
+}
+
+int main(void) {
+    rien(z / 2);
+    
+    z = 3;
+    rien(z);
+    return foo(4, 2) + foo(2, 6) - foo(z, -2) % foo(1, -1);
+}

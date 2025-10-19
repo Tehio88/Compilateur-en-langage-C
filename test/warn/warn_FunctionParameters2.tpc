@@ -1,0 +1,11 @@
+char next_character(char c) {
+    return 'c' + 1;
+}
+
+int two(void) {
+    return 2;
+}
+
+int main(void) {
+    return next_character(two());
+}

@@ -1,0 +1,6 @@
+int main(void) {
+    int exp;
+    while (exp) {
+
+    }
+}

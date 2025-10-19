@@ -1,0 +1,16 @@
+void foo(void) {
+    return;
+}
+
+int fonct(void) {
+    return 3;
+}
+
+void return_test(int x) {
+    return;
+}
+
+int main(void) {
+    return fonct();
+}
+

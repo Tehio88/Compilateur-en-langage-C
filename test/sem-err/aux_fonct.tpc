@@ -1,0 +1,16 @@
+char getchar(void) {
+}
+
+void putchar(void) {
+}
+
+char putint(void) {
+    return 'c';
+}
+
+int getint(void) {
+}
+
+int main(void) {
+    return 0;
+}

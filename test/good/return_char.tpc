@@ -1,0 +1,7 @@
+int main(void) {
+    char c;
+    static int x;
+    c = 'A';
+    x = x + 4;
+    return c % 2;
+}

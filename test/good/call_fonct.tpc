@@ -1,0 +1,23 @@
+int foo(int a, char b) {
+    return 1;
+}
+
+char foo1(void) {
+    return 'A';
+}
+
+void rien(int a) {}
+
+int main(void) {
+    int a;
+    char z;
+    a = foo(3, z);
+    a = foo(3, z) + !5;
+    a = 18 % foo(3, z);
+    rien(6);
+    z = foo1();
+    foo1();
+    a = 1 + foo1();
+    //z = foo(foo(-(-(3)), (3 % 5)), 'Z');
+    return foo(a, 'a');
+}

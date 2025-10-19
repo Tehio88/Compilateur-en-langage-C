@@ -1,0 +1,7 @@
+int main(void) {
+    char un, deux, trois;
+    un = '\n';
+    un = '\t';
+    un = '\r';
+    return 1;
+}

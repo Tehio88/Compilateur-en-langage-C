@@ -1,0 +1,11 @@
+void foo(int x, char a) {
+}
+
+void foo2(int x) {
+}
+
+int main(void) {
+    foo();
+    foo2(4);
+    return 0;
+}

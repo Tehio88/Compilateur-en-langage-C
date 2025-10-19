@@ -1,0 +1,9 @@
+int b;
+char x, y;
+int un, deux, trois;
+
+int main(void) { 
+    int a;
+    b = 1;
+    return a;
+}

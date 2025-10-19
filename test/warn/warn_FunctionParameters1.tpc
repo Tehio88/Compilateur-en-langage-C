@@ -1,0 +1,6 @@
+int main(void) {
+    int a;
+    char b;
+    b = a;
+    return 1;
+}

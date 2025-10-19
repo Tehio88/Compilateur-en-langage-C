@@ -1,0 +1,6 @@
+void fonct(void) {}
+
+int main(void) {
+    int x;
+    return fonct();
+}

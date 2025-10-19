@@ -1,0 +1,9 @@
+char add_char(void){
+    return 'x' + 'z';
+}
+
+int main(void){
+    char a;
+    a = add_char();
+    return 0;
+}

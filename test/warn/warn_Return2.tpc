@@ -1,0 +1,7 @@
+char test(char a) {
+    return a - 1;
+}
+
+int main(void) {
+    return test('b');
+}

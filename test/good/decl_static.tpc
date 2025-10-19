@@ -1,0 +1,6 @@
+int main(void) {
+    static int c, n;
+    static char z;
+    n = 6;
+    return -n;
+}

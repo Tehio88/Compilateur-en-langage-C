@@ -1,0 +1,11 @@
+int main(void) {
+    int n;
+    char z;
+    n = getint();
+    putint(n);
+    putchar('A');
+    n = getchar();
+    putint(getint());
+    putchar(getchar());
+    return 2 + getint();
+}

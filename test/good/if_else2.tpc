@@ -1,0 +1,14 @@
+int fonct(int x) {
+    return 2;
+}
+
+int main(void) {
+    int a, b, z;
+    if (!a && 5) {
+        if(1) {
+            while(2) {
+                return fonct(a);
+            }
+        }
+    }
+}

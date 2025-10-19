@@ -1,0 +1,15 @@
+void foo(void) {
+
+}
+
+char fct_char(char a, char b, char c) {
+    return 'A';
+}
+
+int fct1(int a, int b) {
+    return a;
+}
+
+int main(void) {
+    return 0;
+}

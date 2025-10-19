@@ -1,0 +1,10 @@
+// Commentaire
+int fct_un(int a) {
+	return a;
+}
+
+static int x;
+
+int main(void) {
+	return 0;
+}

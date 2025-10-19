@@ -1,0 +1,10 @@
+void foo(void) {}
+
+int main(void) {
+    
+    int x;
+    x = foo() % 2;
+    x = 5 + foo();
+    x = foo() || x;
+    return x;
+}

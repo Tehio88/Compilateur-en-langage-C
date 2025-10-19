@@ -1,0 +1,11 @@
+void foo(void) {
+    
+}
+
+int main(void) {
+    if(foo()) {
+        return 1;
+    } else {
+        return 2;
+    }
+}

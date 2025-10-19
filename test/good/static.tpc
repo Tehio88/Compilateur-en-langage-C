@@ -1,0 +1,10 @@
+int a;
+
+int fonct(int a) {
+    return 2;
+}
+
+int main(void) {
+    static int b;
+    b = 1 + fonct(a);
+}

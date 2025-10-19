@@ -1,0 +1,8 @@
+char fonct(void) {
+    return 'Z';
+}
+
+int main(void) {
+    char z;
+    z = fonct();
+}

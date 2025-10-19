@@ -1,0 +1,10 @@
+int main(void) {
+    int nb, x, y;
+    
+    nb = 2 + y <= 55;
+    nb = x < y;
+    nb = 34 >= (y < 4 < 99); 
+    nb = y > x || !6;
+    nb = 0 <= c * 17 - x && 45 != 2;
+    
+}

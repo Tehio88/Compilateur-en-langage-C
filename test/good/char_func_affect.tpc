@@ -1,0 +1,9 @@
+char fonc(void){
+    return 'a';
+}
+
+int main(void){
+    char a;
+    a = fonc();
+    return 1;
+}

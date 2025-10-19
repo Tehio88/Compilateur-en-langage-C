@@ -1,0 +1,7 @@
+void foo(void) {
+    return putchar('z');
+}
+
+int main(void) {
+    return foo();
+}

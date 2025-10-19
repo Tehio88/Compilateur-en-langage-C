@@ -1,0 +1,7 @@
+int main(void) {
+    int x; int y; int c;
+    x = 1 - 16;
+    y = 24 + !3;
+    c = x + (y % 2) - 4 / 2 + ((((!6))));
+    return c / 2;
+}
